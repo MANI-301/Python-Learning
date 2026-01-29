@@ -1,0 +1,32 @@
+Shopping Cart Assignment Requirements
+Items and Prices:
+Items: Bread, Butter, Jam, Toast, Cheese
+Prices: 45, 150, 200, 80, 250
+Initial Program State:
+When I start the program, the user should be able to see the menu with items and price. Below that, he should be allowed to enter his choice using the menu below:
+Add item into cart
+Update item into cart
+Delete item from cart
+View items in cart
+Exit and print bill
+Menu Logic
+Choice 1: Add item into cart
+Program should ask user the name of item.
+Program should ask user the quantity.
+Once he enters quantity, the items should be added into the cart.
+Choice 2: Update item into cart
+Program should ask user the name of item to update.
+Check if the item is in the cart.
+If yes, ask for quantity to update.
+If cart doesn't have item, show him message "item is not present in the cart" and go to add item choice.
+Choice 3: Delete item from cart
+Program should ask user the name of item to delete.
+Check if the item is in the cart.
+If present, delete the item from the cart.
+If item is not in the cart, show message "no item is in the cart".
+Choice 4: View items in cart
+Display the cart with all the items in the cart as below:
+Name of item, qty, item price.
+Choice 5: Exit and print bill
+Exit the program and display the bill.
+Include: Name of item, qty, item price, total price (itemprice * qty)
